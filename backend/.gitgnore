@@ -1,0 +1,32 @@
+# logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# dependencies
+node_modules/
+
+# env files (Chặn mọi cấu hình môi trường)
+.env
+.env.production
+.env.development
+.env.test
+.env.local
+!.env.example
+
+# misc
+.DS_Store
+*.pem
+
+# testing
+coverage/
+
+# nyc test coverage
+.nyc_output
+
+# pm2 (nếu sau này bạn có dùng pm2 để chạy app)
+.pm2/
